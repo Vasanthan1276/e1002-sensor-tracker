@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:31:15.891Z",
+  "updatedAt": "2026-12-05T16:33:28.246Z",
   "readings": [
     {
       "timestamp": "2026-07-04T01:07:44.722Z",
@@ -15846,6 +15846,23 @@
       "statusSource": "v2-device-list",
       "lastSeen": "2026-12-05T07:22:31.841Z",
       "lastSeenAgeMinutes": 9,
+      "refreshIntervalMinutes": null,
+      "deepSleepDisabled": null,
+      "targetDeepSleepEnabled": 1
+    },
+    {
+      "timestamp": "2026-12-05T16:33:28.246Z",
+      "deviceId": "20230256",
+      "firmware": "v2.01",
+      "battery": 91,
+      "charging": false,
+      "temperature": 30,
+      "humidity": 72.5,
+      "status": "Sleep",
+      "rawStatus": 3,
+      "statusSource": "v2-device-list",
+      "lastSeen": "2026-12-05T16:25:49.026Z",
+      "lastSeenAgeMinutes": 8,
       "refreshIntervalMinutes": null,
       "deepSleepDisabled": null,
       "targetDeepSleepEnabled": 1
